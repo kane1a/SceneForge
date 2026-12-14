@@ -9,6 +9,8 @@
 
 # SceneForge
 
+繁體中文 | [English](README.en.md)
+
 **為中文編劇而生的劇本寫作軟體。** 用注音打字不會亂跳格式，台式、美式劇本隨時切換；從一句話故事、分場大綱到伏筆、知情表、人物關係與時間線，寫劇本需要的都在同一個地方。
 
 https://github.com/user-attachments/assets/aac3ecdb-9fd7-43cb-85eb-0604fa9ca0a0
